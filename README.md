@@ -1,4 +1,3 @@
-[Superstore_Sales_and_Profit_Dashboard.pdf](https://github.com/user-attachments/files/36198629/Superstore_Sales_and_Profit_Dashboard.pdf)
 # Superstore Sales Analysis: SQL and Dashboard
 
 ## Question
@@ -6,10 +5,13 @@ Where does this store make money, and where does it lose it?
 
 ## Data
 Superstore dataset (Kaggle): https://www.kaggle.com/datasets/vivek468/superstore-dataset-final
+
 9,994 orders, 21 columns (orders, customers, products, region, sales, discount, profit), 2014 to 2017. No missing values and no duplicates.
 
 ## Dashboard
 Live dashboard: https://datastudio.google.com/reporting/d1ec9211-7d4c-4d0c-9256-c8c710842f44
+
+
  PDF version: [Dashboard PDF](Superstore_Sales_and_Profit_Dashboard.pdf)
 
 
