@@ -10,7 +10,7 @@ Superstore dataset (Kaggle): https://www.kaggle.com/datasets/vivek468/superstore
 
 ## Dashboard
 Live dashboard: https://datastudio.google.com/reporting/d1ec9211-7d4c-4d0c-9256-c8c710842f44
-PDF version: Superstore_Sales_and_Profit_Dashboard.pdf
+PDF version: PDF version: (Superstore_Sales_and_Profit_Dashboard.pdf)
 
 
 ## Method
